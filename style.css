@@ -1,0 +1,280 @@
+html,
+body {
+  min-height: 100%;
+  margin: 0;
+  overflow-x: hidden;
+  color: white;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+button,
+label,
+p,
+div,
+span,
+a,
+textarea {
+  font-family: "Cairo", sans-serif;
+}
+
+body {
+  font-size: 16px;
+  background: #08111f;
+  position: relative;
+}
+
+.bg {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  overflow: hidden;
+}
+
+.bg img {
+  width: 100%;
+  min-height: 100vh;
+  object-fit: cover;
+  display: block;
+  opacity: 0.9;
+}
+
+.bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to bottom, rgba(5, 10, 20, 0.4), rgba(5, 10, 20, 0.7)),
+    radial-gradient(circle at top right, rgba(255, 255, 255, 0.18), transparent 30%);
+  pointer-events: none;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.main-content {
+  margin: auto;
+  max-width: 1100px;
+  padding: 40px 20px;
+}
+
+.title-section {
+  text-align: center;
+  margin-top: 80px;
+  margin-bottom: 50px;
+}
+
+.main-title {
+  color: white;
+  font-family: "Amiri", serif;
+  font-size: 72px;
+  font-weight: 700;
+  margin: 0 0 18px;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+}
+
+.intro-text {
+  color: rgba(255, 255, 255, 0.96);
+  line-height: 2;
+  font-size: 20px;
+  font-family: "Amiri", serif;
+  font-weight: 400;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.18);
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.theme-divider {
+  width: 75px;
+  border: 4px solid rgba(255, 255, 255, 0.75);
+  border-radius: 999px;
+  margin: 16px auto 26px;
+}
+
+.translator-card {
+  border-radius: 24px;
+  padding: 24px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+.input-label {
+  display: block;
+  color: white;
+  margin-bottom: 12px;
+  font-size: 20px;
+  font-family: "Amiri", serif;
+}
+
+.arabic-input {
+  width: 100%;
+  min-height: 220px;
+  background: rgba(255, 255, 255, 0.1);
+  color: white !important;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 18px;
+  padding: 16px;
+  resize: vertical;
+  outline: none;
+  font-family: "Amiri", serif;
+  font-size: 28px;
+  line-height: 2;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: 0.25s ease;
+}
+
+textarea::placeholder {
+  color: rgba(255, 255, 255, 0.72);
+  font-family: "Amiri", serif;
+}
+
+textarea:focus {
+  border-color: rgba(255, 255, 255, 0.65);
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.12);
+}
+
+.button-row {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+
+.action-btn {
+  background: rgba(255, 255, 255, 0.14) !important;
+  color: white !important;
+  border: 1px solid rgba(255, 255, 255, 0.28) !important;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.action-btn:hover {
+  background: rgba(255, 255, 255, 0.22) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.16);
+}
+
+.primary-btn {
+  min-width: 120px;
+}
+
+.secondary-btn {
+  min-width: 100px;
+}
+
+.status-box {
+  color: white;
+  margin-top: 18px;
+  min-height: 28px;
+  font-size: 17px;
+  font-family: "Amiri", serif;
+}
+
+.results-section {
+  margin-top: 75px;
+}
+
+.results-title {
+  text-align: center;
+  font-family: "Amiri", serif;
+  font-size: 48px;
+  margin-bottom: 0;
+}
+
+.results-grid .w3-half {
+  display: flex;
+}
+
+.result-card {
+  border-radius: 20px;
+  padding: 16px;
+  width: 100%;
+  color: white;
+}
+
+.result-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.result-header h3 {
+  color: white;
+  margin: 0;
+  font-weight: 700;
+}
+
+.copy-btn {
+  font-size: 14px;
+}
+
+.result-box {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  min-height: 110px;
+  padding: 14px;
+  color: white !important;
+  line-height: 1.9;
+  white-space: pre-wrap;
+  word-break: break-word;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.result-ltr {
+  direction: ltr;
+  text-align: left;
+}
+
+.result-rtl {
+  direction: rtl;
+  text-align: right;
+}
+
+button:focus,
+textarea:focus,
+.copy-btn:focus,
+.action-btn:focus {
+  outline: 3px solid rgba(255, 255, 255, 0.28);
+  outline-offset: 2px;
+}
+
+@media screen and (max-width: 992px) {
+  .main-content {
+    padding: 18px;
+  }
+
+  .title-section {
+    margin-top: 60px;
+    margin-bottom: 36px;
+  }
+
+  .main-title {
+    font-size: 52px;
+  }
+
+  .intro-text {
+    font-size: 18px;
+  }
+
+  .results-title {
+    font-size: 38px;
+  }
+}

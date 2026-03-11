@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <title>Arabic Translator</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="bg">
+    <img src="https://i.ibb.co/bMvc7Zr6/Vibrant-Summer-Meadow-Watercolor.png" alt="">
+    <img src="https://i.ibb.co/ZRH04pV3/Vibrant-Summer-Meadow-Watercolor-1.png" alt="">
+    <img src="https://i.ibb.co/bMvc7Zr6/Vibrant-Summer-Meadow-Watercolor.png" alt="">
+  </div>
+
+  <div class="w3-main main-content">
+
+    <div class="title-section">
+      <h1 class="main-title">قسم التحرير</h1>
+      <p class="intro-text">
+        أدخل النص العربي ثم اضغط على زر الترجمة للحصول على الترجمات إلى الإنجليزية والفرنسية والألمانية والإسبانية والروسية والصينية واليابانية.
+      </p>
+    </div>
+
+    <div class="w3-container translator-card glass-card">
+      <label for="arabicText" class="input-label">النص العربي</label>
+
+      <textarea
+        id="arabicText"
+        class="arabic-input"
+        placeholder="اكتب النص العربي هنا..."
+        spellcheck="false"
+        aria-label="النص العربي"
+      ></textarea>
+
+      <div class="button-row">
+        <button type="button" id="translateBtn" class="w3-button action-btn primary-btn w3-round-large">ترجمة</button>
+        <button type="button" id="clearBtn" class="w3-button action-btn secondary-btn w3-round-large">مسح</button>
+      </div>
+
+      <div id="status" class="status-box"></div>
+    </div>
+
+    <div class="w3-container results-section">
+      <h1 class="results-title">النتائج</h1>
+      <hr class="theme-divider" />
+    </div>
+
+    <div class="w3-row-padding results-grid">
+      <div class="w3-half w3-margin-bottom">
+        <div class="result-card glass-card">
+          <div class="result-header">
+            <h3>English</h3>
+            <button type="button" class="copy-btn w3-button action-btn w3-round" data-target="english">نسخ</button>
+          </div>
+          <div id="english" class="result-box result-ltr">ستظهر الترجمة هنا...</div>
+        </div>
+      </div>
+
+      <div class="w3-half w3-margin-bottom">
+        <div class="result-card glass-card">
+          <div class="result-header">
+            <h3>French</h3>
+            <button type="button" class="copy-btn w3-button action-btn w3-round" data-target="french">نسخ</button>
+          </div>
+          <div id="french" class="result-box result-ltr">ستظهر الترجمة هنا...</div>
+        </div>
+      </div>
+
+      <div class="w3-half w3-margin-bottom">
+        <div class="result-card glass-card">
+          <div class="result-header">
+            <h3>German</h3>
+            <button type="button" class="copy-btn w3-button action-btn w3-round" data-target="german">نسخ</button>
+          </div>
+          <div id="german" class="result-box result-ltr">ستظهر الترجمة هنا...</div>
+        </div>
+      </div>
+
+      <div class="w3-half w3-margin-bottom">
+        <div class="result-card glass-card">
+          <div class="result-header">
+            <h3>Spanish</h3>
+            <button type="button" class="copy-btn w3-button action-btn w3-round" data-target="spanish">نسخ</button>
+          </div>
+          <div id="spanish" class="result-box result-ltr">ستظهر الترجمة هنا...</div>
+        </div>
+      </div>
+
+      <div class="w3-half w3-margin-bottom">
+        <div class="result-card glass-card">
+          <div class="result-header">
+            <h3>Russian</h3>
+            <button type="button" class="copy-btn w3-button action-btn w3-round" data-target="russian">نسخ</button>
+          </div>
+          <div id="russian" class="result-box result-ltr">ستظهر الترجمة هنا...</div>
+        </div>
+      </div>
+
+      <div class="w3-half w3-margin-bottom">
+        <div class="result-card glass-card">
+          <div class="result-header">
+            <h3>Chinese</h3>
+            <button type="button" class="copy-btn w3-button action-btn w3-round" data-target="chinese">نسخ</button>
+          </div>
+          <div id="chinese" class="result-box result-ltr">ستظهر الترجمة هنا...</div>
+        </div>
+      </div>
+
+      <div class="w3-half w3-margin-bottom">
+        <div class="result-card glass-card">
+          <div class="result-header">
+            <h3>Japanese</h3>
+            <button type="button" class="copy-btn w3-button action-btn w3-round" data-target="japanese">نسخ</button>
+          </div>
+          <div id="japanese" class="result-box result-ltr">ستظهر الترجمة هنا...</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
